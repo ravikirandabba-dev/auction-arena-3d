@@ -1,0 +1,92 @@
+{
+  "version": 2,
+  "status": "all_10_png_logos_installed",
+  "disclaimer": "Authorized franchise logo manifest for AUCTION ARENA 3D. Official team logos are proprietary trademarks of their respective owners. This project is an independent cricket auction simulation and is not affiliated with or endorsed by the IPL or any franchise.",
+  "supportedFormats": ["png", "webp", "svg"],
+  "installedLogos": [
+    "mi.png",
+    "csk.png",
+    "rcb.png",
+    "kkr.png",
+    "dc.png",
+    "srh.png",
+    "rr.png",
+    "pbks.png",
+    "lsg.png",
+    "gt.png"
+  ],
+  "destinationDirectory": "apps/client/public/assets/logos/",
+  "visualReference": "https://www.iplt20.com/teams",
+  "teams": [
+    {
+      "slotIndex": 0,
+      "stableId": "franchise-0",
+      "code": "MI",
+      "name": "Mumbai Indians",
+      "acceptedPaths": ["/assets/logos/mi.png", "/assets/logos/mi.webp", "/assets/logos/mi.svg"]
+    },
+    {
+      "slotIndex": 1,
+      "stableId": "franchise-1",
+      "code": "CSK",
+      "name": "Chennai Super Kings",
+      "acceptedPaths": ["/assets/logos/csk.png", "/assets/logos/csk.webp", "/assets/logos/csk.svg"]
+    },
+    {
+      "slotIndex": 2,
+      "stableId": "franchise-2",
+      "code": "RCB",
+      "name": "Royal Challengers Bengaluru",
+      "acceptedPaths": ["/assets/logos/rcb.png", "/assets/logos/rcb.webp", "/assets/logos/rcb.svg"]
+    },
+    {
+      "slotIndex": 3,
+      "stableId": "franchise-3",
+      "code": "KKR",
+      "name": "Kolkata Knight Riders",
+      "acceptedPaths": ["/assets/logos/kkr.png", "/assets/logos/kkr.webp", "/assets/logos/kkr.svg"]
+    },
+    {
+      "slotIndex": 4,
+      "stableId": "franchise-4",
+      "code": "DC",
+      "name": "Delhi Capitals",
+      "acceptedPaths": ["/assets/logos/dc.png", "/assets/logos/dc.webp", "/assets/logos/dc.svg"]
+    },
+    {
+      "slotIndex": 5,
+      "stableId": "franchise-5",
+      "code": "SRH",
+      "name": "Sunrisers Hyderabad",
+      "acceptedPaths": ["/assets/logos/srh.png", "/assets/logos/srh.webp", "/assets/logos/srh.svg"]
+    },
+    {
+      "slotIndex": 6,
+      "stableId": "franchise-6",
+      "code": "RR",
+      "name": "Rajasthan Royals",
+      "acceptedPaths": ["/assets/logos/rr.png", "/assets/logos/rr.webp", "/assets/logos/rr.svg"]
+    },
+    {
+      "slotIndex": 7,
+      "stableId": "franchise-7",
+      "code": "PBKS",
+      "name": "Punjab Kings",
+      "acceptedPaths": ["/assets/logos/pbks.png", "/assets/logos/pbks.webp", "/assets/logos/pbks.svg"]
+    },
+    {
+      "slotIndex": 8,
+      "stableId": "franchise-8",
+      "code": "LSG",
+      "name": "Lucknow Super Giants",
+      "acceptedPaths": ["/assets/logos/lsg.png", "/assets/logos/lsg.webp", "/assets/logos/lsg.svg"]
+    },
+    {
+      "slotIndex": 9,
+      "stableId": "franchise-9",
+      "code": "GT",
+      "name": "Gujarat Titans",
+      "acceptedPaths": ["/assets/logos/gt.png", "/assets/logos/gt.webp", "/assets/logos/gt.svg"]
+    }
+  ]
+}

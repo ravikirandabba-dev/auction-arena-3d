@@ -1,0 +1,26 @@
+{
+  "name": "auction-arena-3d",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AUCTION ARENA 3D - Multiplayer 3D Cricket Franchise Auction Game",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c cyan,green \"npm run dev -w @auction-arena/server\" \"npm run dev -w @auction-arena/client\"",
+    "dev:server": "npm run dev -w @auction-arena/server",
+    "dev:client": "npm run dev -w @auction-arena/client",
+    "build": "npm run build -w @auction-arena/shared && npm run build -w @auction-arena/server && npm run build -w @auction-arena/client",
+    "start": "node apps/server/dist/index.js",
+    "test": "npm run test -w @auction-arena/shared && npm run test -w @auction-arena/server",
+    "typecheck": "npm run typecheck -w @auction-arena/shared && npm run typecheck -w @auction-arena/server && npm run typecheck -w @auction-arena/client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

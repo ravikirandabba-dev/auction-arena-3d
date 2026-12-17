@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "tracks": {
+    "celebrationSting": {
+      "enabled": false,
+      "path": "/assets/audio/celebration.mp3",
+      "fallbackBehavior": "synthesized_original_sports_fanfare",
+      "recommendedDurationSec": 4.0,
+      "notes": "Set enabled: true and place an authorized 3-5 second celebration track (celebration.mp3, celebration.wav, or celebration.ogg) in apps/client/public/assets/audio/ to override the built-in original sports percussion + brass celebration sting."
+    }
+  }
+}

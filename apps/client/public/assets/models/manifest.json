@@ -1,0 +1,142 @@
+{
+  "version": 3,
+  "description": "AUCTION ARENA 3D Rigged Human GLB Asset Manifest. Download/export the verified licensed models below (requires user Sketchfab/Adobe Mixamo login) and place them at these exact paths.",
+  "destinationDirectory": "apps/client/public/assets/models/",
+  "textureRequirements": {
+    "format": "PNG or KTX2 embedded in GLB (sRGB BaseColor, Linear Normal & MetallicRoughness)",
+    "heroCharacterTextureSize": "2048x2048",
+    "supportingCharacterTextureSize": "1024x1024",
+    "normalMapSpace": "Tangent"
+  },
+  "skeletonRequirements": {
+    "scaleUnits": "Meters (1.74m - 1.91m standing height), Y-up, origin near feet",
+    "rightHandBoneNames": ["mixamorigRightHand", "RightHand", "hand_r", "Hand_R", "Bip01_R_Hand"],
+    "suitMeshNaming": "Include 'suit', 'jacket', 'blazer', or 'avaturn_look' in torso/outfit mesh name for franchise color tinting"
+  },
+  "models": [
+    {
+      "id": "auctioneer",
+      "role": "Stage Auctioneer (Formal Suit)",
+      "path": "/assets/models/auctioneer.glb",
+      "destinationFile": "apps/client/public/assets/models/auctioneer.glb",
+      "fallbackRuntimePath": "/assets/models/rep_1.glb",
+      "status": "using_temporary_rep_1_fallback_until_dedicated_model_supplied",
+      "expectedHeightMeters": 1.8,
+      "textureSize": "2048x2048",
+      "recommendedSource": {
+        "name": "Free Animated Boss Character",
+        "author": "GameAssetsFin",
+        "license": "CC Attribution (CC BY 4.0)",
+        "modelPage": "https://sketchfab.com/3d-models/free-animated-boss-character-f62b643bd7e64b3b8700bf73e2e44c0c",
+        "downloadFormat": "glTF / GLB (or FBX -> Mixamo/Blender -> GLB)",
+        "requiresManualAuth": true,
+        "requiredModifications": "Scale to 1.80m Y-up, attach Mixamo Idle/Talk/StrikeHammer clips, name hand bone mixamorigRightHand"
+      },
+      "requiredClips": ["StandingIdle", "Idle", "Talk", "Gesture", "StrikeHammer", "Breathing"]
+    },
+    {
+      "id": "rep_1",
+      "role": "Franchise Representative 1 (Paddle Holder, Formal Suit)",
+      "path": "/assets/models/rep_1.glb",
+      "destinationFile": "apps/client/public/assets/models/rep_1.glb",
+      "status": "installed",
+      "inspectedFormat": "Avaturn Rigged GLB (13,955,056 bytes, 54 bones, RightHand hand bone, 29 PBR textures across 13 materials, 1.91m standing height Y-up facing +Z)",
+      "embeddedClipsFound": ["IdleV4.2(maya_head)"],
+      "missingEmbeddedClips": ["SeatedIdle", "Discuss", "RaisePaddle", "LowerPaddle", "Clap", "Celebrate", "Disappointed", "HeadTurn"],
+      "animationWorkflow": "Runtime procedural skeletal keyframe retargeting in apps/client/src/scene/characterAnimations.ts drives SeatedIdle, Discuss, HeadTurn, RaisePaddle, LowerPaddle, Clap, Celebrate, and Disappointed directly on the 54-bone armature.",
+      "expectedHeightMeters": 1.91,
+      "textureSize": "1024x1024 / 2048x2048 embedded PBR",
+      "requiredClips": ["SeatedIdle", "Discuss", "RaisePaddle", "LowerPaddle", "Clap", "Celebrate", "Disappointed", "HeadTurn"]
+    },
+    {
+      "id": "rep_2",
+      "role": "Franchise Representative 2 (Formal Female Representative)",
+      "path": "/assets/models/rep_2.glb",
+      "destinationFile": "apps/client/public/assets/models/rep_2.glb",
+      "expectedHeightMeters": 1.7,
+      "textureSize": "2048x2048",
+      "recommendedSource": {
+        "name": "Mixamo Female Business Character or Ready Player Me / Sketchfab Formal Female",
+        "author": "Adobe Mixamo / Sketchfab CC-BY",
+        "license": "Adobe Mixamo Royalty-Free or CC BY 4.0",
+        "modelPage": "https://www.mixamo.com/",
+        "downloadFormat": "FBX -> Blender glTF 2.0 (.glb)",
+        "requiresManualAuth": true,
+        "requiredModifications": "Export with SeatedIdle, Discuss, Clap, Celebrate, Disappointed, HeadTurn clips baked"
+      },
+      "requiredClips": ["SeatedIdle", "Discuss", "Clap", "Celebrate", "Disappointed", "HeadTurn"]
+    },
+    {
+      "id": "rep_3",
+      "role": "Franchise Representative 3 (Team Analyst, Formal Blazer)",
+      "path": "/assets/models/rep_3.glb",
+      "destinationFile": "apps/client/public/assets/models/rep_3.glb",
+      "expectedHeightMeters": 1.76,
+      "textureSize": "2048x2048",
+      "recommendedSource": {
+        "name": "Mixamo Male Business Character (e.g. 'David' / 'Leonard' in formal blazer)",
+        "author": "Adobe Mixamo",
+        "license": "Adobe Mixamo Royalty-Free",
+        "modelPage": "https://www.mixamo.com/",
+        "downloadFormat": "FBX -> Blender glTF 2.0 (.glb)",
+        "requiresManualAuth": true,
+        "requiredModifications": "Combine Mixamo animations into single GLB via Blender NLA tracks"
+      },
+      "requiredClips": ["SeatedIdle", "Discuss", "Clap", "Celebrate", "Disappointed", "HeadTurn"]
+    },
+    {
+      "id": "rep_4",
+      "role": "Franchise Representative 4 (Franchise Owner)",
+      "path": "/assets/models/rep_4.glb",
+      "destinationFile": "apps/client/public/assets/models/rep_4.glb",
+      "expectedHeightMeters": 1.74,
+      "textureSize": "2048x2048",
+      "recommendedSource": {
+        "name": "Mixamo Formal Character (e.g. 'Sophie' / 'Malcolm')",
+        "author": "Adobe Mixamo",
+        "license": "Adobe Mixamo Royalty-Free",
+        "modelPage": "https://www.mixamo.com/",
+        "downloadFormat": "FBX -> Blender glTF 2.0 (.glb)",
+        "requiresManualAuth": true,
+        "requiredModifications": "Bake SeatedIdle, Discuss, Clap, Celebrate, Disappointed clips to GLB"
+      },
+      "requiredClips": ["SeatedIdle", "Discuss", "Clap", "Celebrate", "Disappointed", "HeadTurn"]
+    },
+    {
+      "id": "staff_1",
+      "role": "Event Floor Coordinator / Camera Crew",
+      "path": "/assets/models/staff_1.glb",
+      "destinationFile": "apps/client/public/assets/models/staff_1.glb",
+      "expectedHeightMeters": 1.77,
+      "textureSize": "1024x1024",
+      "recommendedSource": {
+        "name": "Adobe Mixamo Standing Staff / Production Attire",
+        "author": "Adobe Mixamo",
+        "license": "Adobe Mixamo Royalty-Free",
+        "modelPage": "https://www.mixamo.com/",
+        "downloadFormat": "FBX -> Blender glTF 2.0 (.glb)",
+        "requiresManualAuth": true,
+        "requiredModifications": "Include StandingIdle, Walk, Observe clips"
+      },
+      "requiredClips": ["StandingIdle", "Walk", "Observe", "Idle"]
+    },
+    {
+      "id": "spectator_1",
+      "role": "Seated Spectator / Press Attendee",
+      "path": "/assets/models/spectator_1.glb",
+      "destinationFile": "apps/client/public/assets/models/spectator_1.glb",
+      "expectedHeightMeters": 1.74,
+      "textureSize": "1024x1024",
+      "recommendedSource": {
+        "name": "Adobe Mixamo Seated Spectator",
+        "author": "Adobe Mixamo",
+        "license": "Adobe Mixamo Royalty-Free",
+        "modelPage": "https://www.mixamo.com/",
+        "downloadFormat": "FBX -> Blender glTF 2.0 (.glb)",
+        "requiresManualAuth": true,
+        "requiredModifications": "Include SeatedIdle and Clap clips"
+      },
+      "requiredClips": ["SeatedIdle", "Clap", "Idle"]
+    }
+  ]
+}
